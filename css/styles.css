@@ -5036,3 +5036,16 @@ body.has-sticky-sale {
         max-width: 480px;
     }
 }
+
+/* Three calendars side by side (e.g. current month + next month) */
+.sale-calendars-grid--three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    max-width: 1200px;
+}
+@media (max-width: 900px) {
+    .sale-calendars-grid--three {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 36px;
+        max-width: 480px;
+    }
+}
