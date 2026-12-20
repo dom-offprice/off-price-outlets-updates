@@ -174,8 +174,8 @@
                 <p class="stores"><strong>North Haven, CT</strong><br>110 Republic Dr, left end unit</p>
             </div>
 
-            <form name="fundraise" method="POST" action="/fundraise/thanks/" data-netlify="true" netlify-honeypot="company_website">
-                <input type="hidden" name="form-name" value="fundraise">
+            <form name="fundraise" method="POST" action="/admin/api/messages/submit">
+                <input type="hidden" name="kind" value="fundraiser">
                 <p class="hidden"><label>Leave this empty <input name="company_website" tabindex="-1" autocomplete="off"></label></p>
 
                 <div class="field">
