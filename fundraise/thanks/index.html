@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Request received | Off Price Outlets</title>
+    <meta name="description" content="Host a private shopping event at Off Price Outlets and we donate 10% of the event's sales to your school, team, church or nonprofit. No cost, nothing to sell. Jacksonville, FL and North Haven, CT.">
+    <meta name="robots" content="noindex">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Off Price Outlets">
+    <meta property="og:url" content="https://offpriceoutlets.com/fundraise/">
+    <meta property="og:title" content="Fundraise With Off Price Outlets — 10% back to your group">
+    <meta property="og:description" content="A private shopping event just for your group. Name-brand clothing at 80–90% off retail, and 10% of the event's sales goes back to you. No cost, nothing to sell.">
+    <meta property="og:image" content="https://offpriceoutlets.com/images/og-image.jpg?v=85">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/images/favicon.svg?v=68" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico?v=68" sizes="any">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png?v=68" sizes="180x180">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --red: #DC143C;
+            --red-dark: #B01030;
+            --ink: #111;
+            --gray: #5f5f5f;
+            --line: #e4e4e4;
+            --soft: #f6f6f4;
+            --display: 'Bebas Neue', Impact, sans-serif;
+            --body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+        * { box-sizing: border-box; }
+        html { -webkit-text-size-adjust: 100%; }
+        body { margin: 0; font-family: var(--body); color: var(--ink); background: #fff; line-height: 1.55; }
+        a { color: inherit; }
+        img { max-width: 100%; display: block; }
+        .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+        .top { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 10; }
+        .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+        .top img { height: 42px; width: auto; }
+        .top a.back { font-weight: 700; font-size: 14px; text-decoration: none; color: var(--gray); }
+        .top a.back:hover { color: var(--red); }
+
+        .hero { position: relative; color: #fff; background: #1a1a1a url('/images/fundraise-hero.jpg') center / cover no-repeat; }
+        .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.86) 0%, rgba(0,0,0,.72) 48%, rgba(0,0,0,.25) 100%); }
+        .hero .wrap { position: relative; padding-top: 72px; padding-bottom: 72px; }
+        .kicker { display: inline-block; background: var(--red); color: #fff; font-weight: 800; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 12px; border-radius: 3px; }
+        h1 { font-family: var(--display); font-weight: 400; font-size: clamp(48px, 8vw, 88px); line-height: .95; letter-spacing: .5px; margin: 18px 0 14px; max-width: 12ch; }
+        h1 span { color: #ff3b5c; }
+        .hero p.lead { font-size: clamp(17px, 2.2vw, 20px); max-width: 560px; margin: 0 0 28px; color: #f1f1f1; }
+        .btn { display: inline-block; background: var(--red); color: #fff; font-weight: 800; text-transform: uppercase; letter-spacing: .5px; text-decoration: none; padding: 15px 30px; border-radius: 4px; border: 0; font-size: 16px; cursor: pointer; font-family: var(--body); }
+        .btn:hover { background: var(--red-dark); }
+        .hero .facts { display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 30px; font-weight: 700; font-size: 15px; color: #fff; }
+        .hero .facts span::before { content: "✓"; color: #ff3b5c; margin-right: 8px; }
+
+        section { padding: 64px 0; }
+        h2 { font-family: var(--display); font-weight: 400; font-size: clamp(36px, 5vw, 52px); line-height: 1; margin: 0 0 10px; letter-spacing: .5px; }
+        .sub { color: var(--gray); margin: 0 0 34px; font-size: 17px; max-width: 640px; }
+
+        .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+        .step { border: 1px solid var(--line); border-radius: 8px; padding: 22px 20px; background: #fff; }
+        .step .n { font-family: var(--display); font-size: 44px; color: var(--red); line-height: 1; }
+        .step h3 { margin: 8px 0 6px; font-size: 18px; }
+        .step p { margin: 0; color: var(--gray); font-size: 15px; }
+
+        .who { background: var(--soft); }
+        .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+        .chips span { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 9px 16px; font-weight: 700; font-size: 15px; }
+        .math { margin-top: 30px; background: #fff; border-left: 5px solid var(--red); padding: 18px 22px; border-radius: 4px; max-width: 720px; }
+        .math strong { color: var(--red); }
+
+        .form-section .wrap { display: grid; grid-template-columns: 1fr 1.25fr; gap: 48px; align-items: start; }
+        .side h2 { margin-bottom: 14px; }
+        .side ul { padding-left: 20px; margin: 0 0 22px; color: var(--gray); }
+        .side li { margin-bottom: 8px; }
+        .stores { font-size: 15px; color: var(--gray); }
+        .stores strong { color: var(--ink); }
+
+        form { border: 1px solid var(--line); border-radius: 10px; padding: 28px; background: #fff; box-shadow: 0 10px 30px rgba(0,0,0,.05); }
+        .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 6px; }
+        label .opt { font-weight: 500; color: var(--gray); }
+        .field { margin-bottom: 16px; }
+        input, select, textarea { width: 100%; font: inherit; font-size: 16px; padding: 12px 13px; border: 1px solid #cfcfcf; border-radius: 6px; background: #fff; color: var(--ink); }
+        input:focus, select:focus, textarea:focus { outline: 2px solid var(--red); outline-offset: 1px; border-color: var(--red); }
+        textarea { min-height: 110px; resize: vertical; }
+        .radio { display: flex; gap: 10px; flex-wrap: wrap; }
+        .radio label { display: flex; align-items: center; gap: 8px; font-weight: 600; border: 1px solid #cfcfcf; border-radius: 6px; padding: 10px 14px; cursor: pointer; margin: 0; }
+        .radio input { width: auto; margin: 0; accent-color: var(--red); }
+        .hidden { position: absolute; left: -9999px; }
+        form .btn { width: 100%; padding: 17px; font-size: 17px; margin-top: 6px; }
+        .fine { font-size: 13px; color: var(--gray); margin: 12px 0 0; text-align: center; }
+
+        .faq details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+        .faq summary { font-weight: 800; cursor: pointer; font-size: 17px; }
+        .faq details p { color: var(--gray); margin: 10px 0 0; }
+
+        footer { background: #111; color: #cfcfcf; padding: 34px 0; font-size: 14px; }
+        footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+        footer a { color: #fff; }
+
+        @media (max-width: 900px) {
+            .steps { grid-template-columns: 1fr 1fr; }
+            .form-section .wrap { grid-template-columns: 1fr; gap: 28px; }
+        }
+        @media (max-width: 560px) {
+            .steps { grid-template-columns: 1fr; }
+            .row { grid-template-columns: 1fr; gap: 0; }
+            .hero .wrap { padding-top: 52px; padding-bottom: 52px; }
+            .hero::before { background: rgba(0,0,0,.74); }
+            form { padding: 20px; }
+            section { padding: 48px 0; }
+        }
+    </style>
+</head>
+<body>
+    <header class="top">
+        <div class="wrap">
+            <a href="/" aria-label="Off Price Outlets home"><img src="/images/logo-official.png" alt="Off Price Outlets" width="150" height="42"></a>
+            <a class="back" href="/">← Back to sale dates</a>
+        </div>
+    </header>
+    <div class="hero">
+        <div class="wrap">
+            <span class="kicker">Request received</span>
+            <h1>Thank you! <span>We'll be in touch.</span></h1>
+            <p class="lead">We got your fundraiser request. We'll reach out within a few days to pick a date and send your custom flyer.</p>
+            <a class="btn" href="/">See our sale dates</a>
+        </div>
+    </div>
+    <footer>
+        <div class="wrap">
+            <span>&copy; 2026 Off Price Outlets · Family-owned for 30+ years</span>
+            <span><a href="/fundraise/">Fundraise with us</a> · <a href="/">Sale dates &amp; locations</a></span>
+        </div>
+    </footer>
+</body>
+</html>
