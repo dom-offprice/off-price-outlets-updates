@@ -11,3 +11,8 @@
 
 /robots.txt
   Content-Type: text/plain; charset=utf-8
+
+
+/images/events/*
+  Access-Control-Allow-Origin: *
+  
