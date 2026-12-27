@@ -5049,3 +5049,135 @@ body.has-sticky-sale {
         max-width: 480px;
     }
 }
+
+/* Loyalty rewards */
+.rewards {
+    padding: 56px 20px 64px;
+    background: linear-gradient(180deg, #fff 0%, #faf7f8 100%);
+    scroll-margin-top: 80px;
+}
+.rewards-card {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: clamp(28px, 5vw, 56px);
+    border-radius: 18px;
+    color: var(--white);
+    background: linear-gradient(165deg, #ef274d 0%, var(--primary-red) 48%, var(--primary-red-dark) 100%);
+    box-shadow: 0 16px 40px rgba(220, 20, 60, 0.18);
+}
+.rewards-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.6rem, 7vw, 4.2rem);
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    line-height: 0.95;
+    color: var(--white);
+    margin: 0 0 14px;
+    text-wrap: balance;
+}
+.rewards-lead {
+    max-width: 580px;
+    margin: 0;
+    font-size: clamp(1.05rem, 2.6vw, 1.15rem);
+    font-weight: 600;
+    line-height: 1.5;
+}
+/* The line is to scale: 100 of 275 points sits at 36.4% */
+.rewards-track {
+    position: relative;
+    list-style: none;
+    height: 118px;
+    margin: 40px 0 36px;
+    padding: 0;
+    border-bottom: 6px solid rgba(255, 255, 255, 0.35);
+}
+.rewards-track::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 36.4%;
+    height: 6px;
+    background: var(--white);
+}
+.rewards-stop {
+    position: absolute;
+    bottom: 20px;
+    text-align: right;
+    line-height: 1;
+}
+.rewards-stop--five { right: 63.6%; }
+.rewards-stop--fifteen { right: 0; }
+.rewards-stop strong {
+    display: block;
+    font-family: var(--font-display);
+    font-weight: 400;
+    white-space: nowrap;
+}
+.rewards-stop--five strong { font-size: clamp(2.2rem, 7vw, 3.6rem); }
+.rewards-stop--fifteen strong { font-size: clamp(3rem, 11vw, 5.4rem); }
+.rewards-stop span {
+    font-size: 1rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+.rewards-stop::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: -32px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--white);
+    z-index: 1;
+}
+.rewards-join {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+.rewards-store h3 {
+    font-family: var(--font-display);
+    font-size: 1.8rem;
+    font-weight: 400;
+    color: var(--white);
+    margin: 0 0 4px;
+}
+.rewards-store p {
+    margin: 0;
+    font-weight: 500;
+    line-height: 1.5;
+}
+.rewards-btn {
+    margin-top: 16px;
+    background: var(--white);
+    color: var(--primary-red-dark);
+}
+.rewards-btn:hover,
+.rewards-btn:focus-visible {
+    background: var(--black);
+    color: var(--white);
+}
+.rewards-fine {
+    margin: 32px 0 0;
+    font-size: 0.82rem;
+    font-weight: 500;
+    line-height: 1.5;
+}
+@media (max-width: 640px) {
+    .rewards-join { grid-template-columns: 1fr; gap: 26px; }
+    .rewards-btn { display: block; padding-left: 16px; padding-right: 16px; }
+}
+/* Small laptops: keep the full menu on one line */
+@media (min-width: 769px) and (max-width: 1099px) {
+    .nav-menu { gap: 13px; }
+    .nav-menu a { font-size: 15px; }
+    .nav-follow-btn { white-space: nowrap; padding-left: 14px; padding-right: 14px; }
+}
+/* Tablets: these three stay reachable by scrolling and in the footer */
+@media (min-width: 769px) and (max-width: 990px) {
+    .nav-menu li:nth-child(4),
+    .nav-menu li:nth-child(5),
+    .nav-menu li:nth-child(6) { display: none; }
+}
