@@ -5192,21 +5192,16 @@ body.has-sticky-sale {
     text-align: center;
     white-space: nowrap;
 }
-.rewards-receipt-note {
-    margin: 9px 0 0;
-    font-size: 0.78rem;
-    line-height: 1.35;
-    text-align: center;
-    color: #595959;
-}
 
-.rewards-join { padding-top: 32px; }
+.rewards-join { padding-top: 30px; }
 .rewards-join p {
     max-width: 430px;
-    margin: 16px 0 0;
+    margin: 0 0 14px;
     font-weight: 500;
     line-height: 1.5;
 }
+.rewards-btns { display: flex; gap: 12px; }
+.rewards-btn { padding: 15px 24px; white-space: nowrap; }
 .rewards-btn:focus-visible {
     outline: 3px solid var(--black);
     outline-offset: 3px;
@@ -5224,6 +5219,7 @@ body.has-sticky-sale {
     .rewards-scene { padding-left: 40px; }
     .rewards-tag { --notch: 34px; padding: 16px 18px 12px 53px; }
     .rewards-tag strong { font-size: 3rem; }
+    .rewards-btn { padding: 14px 16px; font-size: 15px; }
 }
 @media (max-width: 860px) {
     /* One phone screen: photo and a short receipt sit side by side */
@@ -5274,10 +5270,10 @@ body.has-sticky-sale {
     .rewards-receipt dl div { padding: 1px 0; font-size: 0.92rem; }
     .rewards-receipt .rewards-receipt-total { margin-top: 0; padding-top: 7px; }
     .rewards-receipt-won { margin-top: 7px; padding: 9px 6px 6px; font-size: 1.6rem; }
-    .rewards-receipt-note { margin-top: 6px; font-size: 0.72rem; }
     .rewards-join { padding-top: 22px; }
-    .rewards-btn { display: block; padding: 15px 12px; }
-    .rewards-join p { max-width: none; margin-top: 12px; font-size: 0.97rem; line-height: 1.45; }
+    .rewards-btns { gap: 10px; }
+    .rewards-btn { flex: 1 1 0; padding: 15px 6px; font-size: 0.86rem; letter-spacing: 0.02em; }
+    .rewards-join p { max-width: none; margin-bottom: 12px; font-size: 0.97rem; line-height: 1.45; }
     .rewards-fine { margin-top: 16px; padding-top: 12px; font-size: 0.75rem; line-height: 1.45; }
 }
 @media (min-width: 561px) and (max-width: 860px) {
@@ -5287,6 +5283,7 @@ body.has-sticky-sale {
     .rewards-photo { object-position: 50% 46%; }
 }
 @media (max-width: 350px) {
+    .rewards-btn { font-size: 0.78rem; }
     .rewards-tag { --notch: 22px; padding-left: 34px; }
     .rewards-tag strong { font-size: 2.1rem; }
     .rewards-tag span { font-size: 0.8rem; }
