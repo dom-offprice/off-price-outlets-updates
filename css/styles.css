@@ -5052,7 +5052,7 @@ body.has-sticky-sale {
 
 /* Loyalty rewards */
 .rewards {
-    padding: 72px 0 64px;
+    padding: 64px 0 48px;
     overflow-x: clip;
     background: var(--white);
     border-bottom: 1px solid rgba(0, 0, 0, 0.06);
@@ -5060,72 +5060,68 @@ body.has-sticky-sale {
 }
 .rewards-main {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
-    gap: 56px;
-    align-items: center;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas: "copy scene" "join scene";
+    grid-template-rows: auto 1fr;
+    column-gap: 56px;
 }
+.rewards-copy { grid-area: copy; padding-top: 28px; }
+.rewards-scene { grid-area: scene; }
+.rewards-join { grid-area: join; }
 .rewards-title {
     font-family: var(--font-display);
-    font-size: clamp(3rem, 6.4vw, 5.2rem);
+    font-size: clamp(2.9rem, 6.6vw, 5.4rem);
     font-weight: 400;
     letter-spacing: 0.01em;
     line-height: 0.92;
     color: var(--black);
-    margin: 0 0 18px;
+    margin: 0 0 16px;
     text-wrap: balance;
 }
 .rewards-lead {
-    max-width: 440px;
+    max-width: 430px;
     margin: 0;
     font-size: 1.12rem;
     font-weight: 500;
-    line-height: 1.55;
+    line-height: 1.5;
 }
 /* Price tags: same shape as the tag in the logo */
 .rewards-tags {
     list-style: none;
-    margin: 32px 0 0;
+    margin: 28px 0 0;
     padding: 0;
-    display: grid;
+    display: flex;
     gap: 14px;
-    justify-items: start;
 }
 .rewards-tag {
-    --notch: 38px;
-    display: flex;
-    align-items: baseline;
-    gap: 14px;
+    --notch: 42px;
+    padding: 19px 26px 15px 66px;
     color: var(--white);
     background: radial-gradient(circle at var(--notch) 50%, var(--white) 0 6px, var(--primary-red) 6.8px);
     clip-path: polygon(var(--notch) 0, 100% 0, 100% 100%, var(--notch) 100%, 0 50%);
-    line-height: 1;
+    white-space: nowrap;
 }
 .rewards-tag strong {
+    display: block;
     font-family: var(--font-display);
+    font-size: 3.7rem;
     font-weight: 400;
-    white-space: nowrap;
+    line-height: 0.92;
 }
 .rewards-tag span {
+    display: block;
+    font-size: 1rem;
     font-weight: 700;
-    white-space: nowrap;
+    line-height: 1.3;
 }
-.rewards-tag--five { padding: 15px 24px 11px 62px; }
-.rewards-tag--five strong { font-size: 2.7rem; }
-.rewards-tag--five span { font-size: 1rem; }
-.rewards-tag--fifteen {
-    --notch: 50px;
-    padding: 20px 30px 14px 78px;
-}
-.rewards-tag--fifteen strong { font-size: 4.2rem; }
-.rewards-tag--fifteen span { font-size: 1.12rem; }
 
 .rewards-scene {
     position: relative;
-    padding: 0 0 34px 116px;
+    padding: 0 0 24px 96px;
 }
 .rewards-photo {
     width: 100%;
-    height: 560px;
+    height: 536px;
     object-fit: cover;
     object-position: 62% 50%;
 }
@@ -5133,7 +5129,9 @@ body.has-sticky-sale {
     position: absolute;
     left: 0;
     bottom: 0;
-    width: 306px;
+    width: 300px;
+    padding: 28px 26px 30px;
+    color: var(--black);
     transform: rotate(-2deg);
 }
 /* Paper, torn edge and shadow live on an empty layer: masking the text itself made Chrome drop lines */
@@ -5147,17 +5145,13 @@ body.has-sticky-sale {
         conic-gradient(from -45deg at bottom, var(--white) 0 90deg, transparent 0) bottom / 12px 6.5px repeat-x;
     filter: drop-shadow(0 14px 22px rgba(0, 0, 0, 0.26));
 }
-.rewards-receipt-paper {
-    padding: 30px 26px 34px;
-    color: var(--black);
-}
 .rewards-receipt-logo {
-    width: 128px;
+    width: 124px;
     height: auto;
-    margin: 0 auto 14px;
+    margin: 0 auto 12px;
 }
 .rewards-receipt-title {
-    margin: 0 0 14px;
+    margin: 0 0 12px;
     text-align: center;
     font-weight: 700;
     font-size: 1rem;
@@ -5171,15 +5165,15 @@ body.has-sticky-sale {
     padding: 3px 0;
     font-size: 0.97rem;
     font-weight: 500;
-    line-height: 1.45;
+    line-height: 1.4;
 }
 .rewards-receipt dd {
     margin: 0;
     font-variant-numeric: tabular-nums;
 }
 .rewards-receipt .rewards-receipt-total {
-    margin-top: 10px;
-    padding-top: 11px;
+    margin-top: 9px;
+    padding-top: 10px;
     border-top: 2px dashed #b5b5b5;
     font-weight: 800;
 }
@@ -5188,120 +5182,114 @@ body.has-sticky-sale {
     font-weight: 800;
 }
 .rewards-receipt-won {
-    margin: 14px 0 0;
-    padding: 13px 8px 9px;
+    margin: 12px 0 0;
+    padding: 12px 8px 8px;
     background: var(--primary-red);
     color: var(--white);
     font-family: var(--font-display);
     font-size: 1.85rem;
     line-height: 1;
     text-align: center;
+    white-space: nowrap;
 }
 .rewards-receipt-note {
-    margin: 10px 0 0;
+    margin: 9px 0 0;
     font-size: 0.78rem;
-    line-height: 1.4;
+    line-height: 1.35;
     text-align: center;
     color: #595959;
 }
 
-.rewards-join {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    margin-top: 56px;
-    border-top: 2px solid var(--black);
-}
-.rewards-store {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 28px 40px 0 0;
-}
-.rewards-store + .rewards-store {
-    padding: 28px 0 0 40px;
-    border-left: 1px solid #d9d9d9;
-}
-.rewards-store h3 {
-    font-family: var(--font-display);
-    font-size: 2rem;
-    font-weight: 400;
-    line-height: 1;
-    margin: 0 0 8px;
-}
-.rewards-store p {
-    margin: 0 0 18px;
+.rewards-join { padding-top: 32px; }
+.rewards-join p {
+    max-width: 430px;
+    margin: 16px 0 0;
     font-weight: 500;
     line-height: 1.5;
-}
-.rewards-btn { margin-top: auto; }
-.rewards-btn--outline {
-    padding: 12px 30px;
-    border: 2px solid var(--black);
-    color: var(--black);
-    background: transparent;
-}
-.rewards-btn--outline:hover {
-    background: var(--black);
-    color: var(--white);
 }
 .rewards-btn:focus-visible {
     outline: 3px solid var(--black);
     outline-offset: 3px;
 }
 .rewards-fine {
-    max-width: 900px;
     margin: 32px 0 0;
+    padding-top: 18px;
+    border-top: 1px solid #d9d9d9;
     font-size: 0.82rem;
     line-height: 1.55;
     color: #595959;
 }
-@media (max-width: 1040px) {
-    .rewards-main { gap: 36px; }
-    .rewards-scene { padding-left: 60px; }
+@media (max-width: 1080px) {
+    .rewards-main { column-gap: 32px; }
+    .rewards-scene { padding-left: 40px; }
+    .rewards-tag { --notch: 34px; padding: 16px 18px 12px 53px; }
+    .rewards-tag strong { font-size: 3rem; }
 }
 @media (max-width: 860px) {
-    .rewards { padding: 52px 0 48px; }
-    .rewards-main { grid-template-columns: minmax(0, 1fr); gap: 36px; }
-    .rewards-lead { max-width: 520px; }
-    .rewards-tags { margin-top: 24px; gap: 12px; }
-    /* Photo runs edge to edge with the receipt laid over it */
+    /* One phone screen: photo and a short receipt sit side by side */
+    .rewards { padding: 40px 0 32px; }
+    .rewards-main {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas: "copy" "scene" "join";
+        grid-template-rows: none;
+    }
+    .rewards-copy { padding-top: 0; }
+    .rewards-title { margin-bottom: 10px; }
+    .rewards-lead { max-width: none; font-size: 1.03rem; line-height: 1.45; }
+    .rewards-tags { margin-top: 18px; gap: 10px; }
+    .rewards-tag {
+        --notch: 28px;
+        flex: 1 1 0;
+        padding: 13px 10px 9px 44px;
+        background: radial-gradient(circle at var(--notch) 50%, var(--white) 0 5px, var(--primary-red) 5.8px);
+    }
+    .rewards-tag strong { font-size: 2.4rem; }
+    .rewards-tag span { font-size: 0.88rem; }
     .rewards-scene {
-        margin: 0 -20px;
-        padding: 0 0 40px;
+        display: flex;
+        align-items: center;
+        margin: 22px 0 0;
+        padding: 0;
+    }
+    .rewards-scene picture {
+        position: absolute;
+        inset: 0 34% 0 -20px;
     }
     .rewards-photo {
-        height: 440px;
-        object-position: 50% 40%;
+        height: 100%;
+        object-position: 60% 70%;
     }
     .rewards-receipt {
         position: relative;
         left: auto;
-        width: min(306px, calc(100% - 56px));
-        margin: -300px auto 0;
+        bottom: auto;
+        width: 236px;
+        margin: 14px 0 14px auto;
+        padding: 16px 16px 20px;
         transform: rotate(-1.5deg);
     }
-    .rewards-scene { padding-bottom: 0; }
+    .rewards-receipt-logo { width: 92px; margin-bottom: 7px; }
+    .rewards-receipt-title { margin-bottom: 6px; font-size: 0.92rem; }
+    .rewards-receipt-item { display: none !important; }
+    .rewards-receipt dl div { padding: 1px 0; font-size: 0.92rem; }
+    .rewards-receipt .rewards-receipt-total { margin-top: 0; padding-top: 7px; }
+    .rewards-receipt-won { margin-top: 7px; padding: 9px 6px 6px; font-size: 1.6rem; }
+    .rewards-receipt-note { margin-top: 6px; font-size: 0.72rem; }
+    .rewards-join { padding-top: 22px; }
+    .rewards-btn { display: block; padding: 15px 12px; }
+    .rewards-join p { max-width: none; margin-top: 12px; font-size: 0.97rem; line-height: 1.45; }
+    .rewards-fine { margin-top: 16px; padding-top: 12px; font-size: 0.75rem; line-height: 1.45; }
 }
-@media (max-width: 640px) {
-    .rewards-tag--fifteen strong { font-size: 3.5rem; }
-    .rewards-tag--fifteen { padding-right: 22px; padding-left: 72px; gap: 12px; }
-    .rewards-tag--fifteen span { font-size: 1rem; }
-    .rewards-join { grid-template-columns: 1fr; margin-top: 40px; }
-    .rewards-store { padding: 24px 0 0; }
-    .rewards-store + .rewards-store {
-        margin-top: 28px;
-        padding: 24px 0 0;
-        border-left: 0;
-        border-top: 1px solid #d9d9d9;
-    }
-    .rewards-btn { width: 100%; padding-left: 14px; padding-right: 14px; }
+@media (min-width: 561px) and (max-width: 860px) {
+    .rewards-tags { max-width: 420px; }
+    .rewards-receipt { width: 290px; margin-right: 6%; }
+    .rewards-scene picture { inset: 0 -20px; }
+    .rewards-photo { object-position: 50% 46%; }
 }
-@media (max-width: 380px) {
-    .rewards-tag--fifteen { --notch: 38px; padding: 17px 16px 12px 56px; }
-    .rewards-tag--fifteen strong { font-size: 2.9rem; }
-    .rewards-tag--fifteen span { font-size: 0.95rem; }
-    .rewards-tag--five { --notch: 30px; padding: 13px 18px 9px 48px; }
-    .rewards-tag--five strong { font-size: 2.3rem; }
+@media (max-width: 350px) {
+    .rewards-tag { --notch: 22px; padding-left: 34px; }
+    .rewards-tag strong { font-size: 2.1rem; }
+    .rewards-tag span { font-size: 0.8rem; }
 }
 /* Small laptops: keep the full menu on one line */
 @media (min-width: 769px) and (max-width: 1099px) {
